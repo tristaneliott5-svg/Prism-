@@ -1,0 +1,15 @@
+{
+  "mode": "demo",
+  "roles": {
+    "plan": "",
+    "review": "",
+    "build": "",
+    "final": ""
+  },
+  "models": {
+    "openai": "",
+    "claude": "",
+    "gemini": "",
+    "deepseek": ""
+  }
+}
